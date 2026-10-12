@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Start here](Start-here)
 - [Features at a glance](Features-at-a-glance)
+- [More capabilities](More-capabilities)
 
 **Do the work**
 

@@ -19,6 +19,7 @@ For an organization that supplies an identity roster and shared tooling, the age
 
 - [Start here](Start-here): choose a first step and learn the few terms you will see.
 - [Features at a glance](Features-at-a-glance): scan the things you can ask an agent to do.
+- [More capabilities](More-capabilities): find model, runtime, provider, access, and audit features.
 - [Give an agent a GitHub identity](GitHub-identity): set up a bot and make a PR you can review.
 - [Everyday work](Everyday-work): start a task, involve teammates, and check a change before publishing.
 - [Your agents](Your-agents): find, create, guide, and control lasting agents.
